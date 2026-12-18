@@ -1,0 +1,31 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: myWebFont;
+    /* font-style: NORMAL_OR_ITALIC; */
+    /* font-weight: NUMERIC_WEIGHT_VALUE; */
+    src: url(fonts/Mali-Regular.ttf);
+}
+
+body {
+    font-family: myWebFont;
+    font-size: 20px;
+}
+
+.top {
+    max-width: 800px;
+    /* min-height: 100vh; */
+}
+
+.main-img {
+    width: 100%;
+    height: 420px;
+    display: block;
+}
+
+.inback p {
+    background-color: rgb(236, 234, 234);
+    
+}
